@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="444" viewBox="0 0 720 444" lang="en" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <title id="title">Seven categories of desktop data</title>
+  <desc id="desc">Graphic by Banthropic based on Anthropic’s Help Center (0001, E16). The desktop test covered device identifiers, hardware, system and security, network, regional settings, device setup and specific tools. The data varied by device.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212123"] { fill: #efeee9; }
+      [stroke="#212123"] { stroke: #efeee9; }
+      [fill="#565a5c"] { fill: #c4c5c2; }
+      [fill="#b93615"] { fill: #ff9676; }
+      [stroke="#df4724"] { stroke: #ff8562; }
+      [fill="#206d67"] { fill: #87cbc1; }
+      [stroke="#d9d9d3"] { stroke: #4a4d4d; }
+      [fill="#ffffff"] { fill: #1c1e20; }
+      [fill="#fcfaf6"] { fill: #232426; }
+    }
+  </style>
+  <rect x="1" y="1" width="718" height="442" rx="14" fill="#ffffff" stroke="#d9d9d3" stroke-width="1.5"/>
+  <path d="M2 15Q2 2 15 2H705Q718 2 718 15V62H2Z" fill="#fcfaf6"/>
+  <text x="24" y="39" font-size="16" font-weight="700" fill="#b93615" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">FIG. 02</text>
+  <text x="115" y="40" font-size="22" font-weight="700" fill="#212123" text-anchor="start">Seven categories of desktop data</text>
+  <text x="695" y="39" font-size="15" font-weight="600" fill="#565a5c" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">0001 / E16</text>
+  <path d="M1 62L719 62" stroke="#d9d9d3"/>
+  <g>
+    <g transform="translate(69 89) scale(1.075)" fill="none" stroke="#212123" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <rect x="11" y="11" width="32" height="32" rx="5"/>
+      <path d="M18 5v6m9-6v6m9-6v6M18 43v6m9-6v6m9-6v6M5 18h6m-6 9h6m-6 9h6m32-18h6m-6 9h6m-6 9h6"/>
+      <g stroke="#df4724">
+        <circle cx="23" cy="25" r="5"/>
+        <path d="m26.5 28.5 7.5 7.5m-3-3 2.8-2.8M28 30l2.5-2.5"/>
+      </g>
+    </g>
+    <text x="98" y="176" font-size="19" font-weight="600" fill="#212123" text-anchor="middle">Device</text>
+    <text x="98" y="199" font-size="19" font-weight="600" fill="#212123" text-anchor="middle">identifiers</text>
+  </g>
+  <g>
+    <g transform="translate(244 89) scale(1.075)" fill="none" stroke="#212123" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <rect x="5" y="8" width="44" height="30" rx="3"/>
+      <path d="M24 38l-2 7h-5m13-7 2 7h5m-15 0h10M5 32h44"/>
+      <path stroke="#df4724" d="M13 25v-7h6v7zm11 0V14h6v11zm11 0v-5h6v5z"/>
+    </g>
+    <text x="273" y="176" font-size="19" font-weight="600" fill="#212123" text-anchor="middle">Hardware</text>
+  </g>
+  <g>
+    <g transform="translate(418 89) scale(1.075)" fill="none" stroke="#212123" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <path d="M27 4c7 5 14 6 18 7v13c0 11-8 20-18 26C17 44 9 35 9 24V11c4-1 11-2 18-7Z"/>
+      <path stroke="#df4724" d="m18 26 6 6 12-13" stroke-width="3.2"/>
+    </g>
+    <text x="447" y="176" font-size="19" font-weight="600" fill="#212123" text-anchor="middle">System and</text>
+    <text x="447" y="199" font-size="19" font-weight="600" fill="#212123" text-anchor="middle">security</text>
+  </g>
+  <g>
+    <g transform="translate(593 89) scale(1.075)" fill="none" stroke="#212123" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <path d="M19 13h16M15 18l9 17m15-17-9 17"/>
+      <circle cx="12" cy="12" r="7"/>
+      <circle cx="42" cy="12" r="7"/>
+      <circle stroke="#df4724" cx="27" cy="41" r="8"/>
+      <circle stroke="#df4724" cx="27" cy="41" r="1.7"/>
+    </g>
+    <text x="622" y="176" font-size="19" font-weight="600" fill="#212123" text-anchor="middle">Network</text>
+  </g>
+  <g>
+    <g transform="translate(129 234) scale(1.075)" fill="none" stroke="#212123" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <circle cx="27" cy="27" r="21"/>
+      <ellipse cx="27" cy="27" rx="10" ry="21"/>
+      <path d="M10 15q17 8 34 0M10 39q17-8 34 0"/>
+      <path stroke="#df4724" d="M6 27h42" stroke-width="2.7"/>
+    </g>
+    <text x="158" y="321" font-size="19" font-weight="600" fill="#212123" text-anchor="middle">Regional settings</text>
+  </g>
+  <g>
+    <g transform="translate(331 234) scale(1.075)" fill="none" stroke="#212123" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <path d="M9 35V12q0-3 3-3h30q3 0 3 3v23M4 35h46l-3 7q-1 2-4 2H11q-3 0-4-2ZM22 36l1 3h8l1-3"/>
+      <path stroke="#df4724" d="M17 19h19m-19 7h19"/>
+      <circle stroke="#df4724" fill="#ffffff" cx="23" cy="19" r="2.6"/>
+      <circle stroke="#df4724" fill="#ffffff" cx="31" cy="26" r="2.6"/>
+    </g>
+    <text x="360" y="321" font-size="19" font-weight="600" fill="#212123" text-anchor="middle">Device setup</text>
+  </g>
+  <g>
+    <g transform="translate(533 234) scale(1.075)" fill="none" stroke="#212123" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <rect x="5" y="15" width="44" height="29" rx="4"/>
+      <path d="M18 15v-5q0-3 3-3h12q3 0 3 3v5M5 27h44m-24 7h4"/>
+      <path stroke="#df4724" fill="#ffffff" d="M13 23h6v9h-6zm22 0h6v9h-6z"/>
+    </g>
+    <text x="562" y="321" font-size="19" font-weight="600" fill="#212123" text-anchor="middle">Specific tools</text>
+  </g>
+  <path d="M1 353L719 353" stroke="#d9d9d3"/>
+  <text x="360" y="389" font-size="20" font-weight="700" fill="#212123" text-anchor="middle">Anthropic says the data varied by device.</text>
+  <text x="360" y="417" font-size="18" font-weight="400" fill="#565a5c" text-anchor="middle">The list does not identify the fields in any one report.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="482" viewBox="0 0 720 482" lang="en" role="img" aria-labelledby="title" aria-describedby="desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <title id="title">Reported reasoning tokens in one pair of Codex runs</title>
+  <desc id="desc">Chart by Banthropic using @wenner’s data from openai/codex#69814 (0002, E06 and E07). Both runs used the same user prompt. Codex CLI 0.166.0 reported cumulative thread totals of 424 reasoning tokens and 19,648 input tokens for the ChatGPT subscription run, and 6,518 reasoning tokens and 34,152 input tokens for the OpenAI API run. The SVG files were 4.5 KB and 28.1 KB, respectively. The configurations differed. Neither the drawings nor the totals identify which model handled either request.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212123"] { fill: #efeee9; }
+      [stroke="#212123"] { stroke: #efeee9; }
+      [fill="#565a5c"] { fill: #c4c5c2; }
+      [fill="#b93615"] { fill: #ff9676; }
+      [stroke="#b93615"] { stroke: #ff9676; }
+      [fill="#206d67"] { fill: #87cbc1; }
+      [stroke="#d9d9d3"] { stroke: #4a4d4d; }
+      [stroke="#969894"] { stroke: #898f8b; }
+      [fill="#ffffff"] { fill: #1c1e20; }
+      [fill="#fcfaf6"] { fill: #232426; }
+    }
+  </style>
+  <rect x="1" y="1" width="718" height="480" rx="14" fill="#ffffff" stroke="#d9d9d3" stroke-width="1.5"/>
+  <path d="M2 15Q2 2 15 2H705Q718 2 718 15V62H2Z" fill="#fcfaf6"/>
+  <text x="24" y="39" font-size="16" font-weight="700" fill="#b93615" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">FIG. 01</text>
+  <g transform="translate(112 15)" fill="none" stroke="#212123" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="22" r="9"/>
+    <circle cx="40" cy="22" r="9"/>
+    <path d="M10 22L19 10H34L24 22H10M24 22L17 5" stroke="#b93615" stroke-width="2.2"/>
+    <path d="M40 22L32 4H38M14 5H21M24 22L27 26H30"/>
+    <circle cx="24" cy="22" r="2.2" fill="#ffffff"/>
+  </g>
+  <text x="176" y="40" font-size="22" font-weight="700" fill="#212123" text-anchor="start">The pelican test</text>
+  <text x="695" y="39" font-size="15" font-weight="600" fill="#565a5c" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">0002 / E06 + E07</text>
+  <path d="M1 62H719" stroke="#d9d9d3"/>
+  <text x="32" y="108" font-size="27" font-weight="700" fill="#212123" text-anchor="start">Reasoning tokens</text>
+  <text x="688" y="107" font-size="19" font-weight="500" fill="#565a5c" text-anchor="end">Codex CLI 0.166.0 · Thread totals</text>
+  <path d="M32 128H688" stroke="#d9d9d3" stroke-dasharray="4 4"/>
+  <g>
+    <text x="32" y="168" font-size="23" font-weight="650" fill="#212123" text-anchor="start">ChatGPT subscription</text>
+    <text x="688" y="168" font-size="19" font-weight="450" fill="#565a5c" text-anchor="end">19,648 input tokens  ·  4.5 KB SVG</text>
+    <rect x="32" y="188" width="33.92" height="28" fill="#b93615"/>
+    <text x="79.92" y="215" font-size="38" font-weight="750" fill="#b93615" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">424</text>
+  </g>
+  <g>
+    <text x="32" y="262" font-size="23" font-weight="650" fill="#212123" text-anchor="start">OpenAI API</text>
+    <text x="688" y="262" font-size="19" font-weight="450" fill="#565a5c" text-anchor="end">34,152 input tokens  ·  28.1 KB SVG</text>
+    <rect x="32" y="282" width="521.44" height="28" fill="#206d67"/>
+    <text x="567.44" y="309" font-size="38" font-weight="750" fill="#206d67" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">6,518</text>
+  </g>
+  <path d="M32 330H672M32 330v7M192 330v7M352 330v7M512 330v7M672 330v7" stroke="#969894" fill="none" stroke-width="1.25"/>
+  <text x="32" y="358" font-size="16" font-weight="500" fill="#565a5c" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">0</text>
+  <text x="192" y="358" font-size="16" font-weight="500" fill="#565a5c" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">2,000</text>
+  <text x="352" y="358" font-size="16" font-weight="500" fill="#565a5c" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">4,000</text>
+  <text x="512" y="358" font-size="16" font-weight="500" fill="#565a5c" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">6,000</text>
+  <text x="672" y="358" font-size="16" font-weight="500" fill="#565a5c" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">8,000</text>
+  <path d="M1 377H719" stroke="#d9d9d3"/>
+  <text x="360" y="408" font-size="21" font-weight="700" fill="#212123" text-anchor="middle">One pair of runs with the same user prompt</text>
+  <text x="360" y="437" font-size="19" font-weight="400" fill="#565a5c" text-anchor="middle">The configurations and input token counts differed.</text>
+  <text x="360" y="463" font-size="19" font-weight="400" fill="#565a5c" text-anchor="middle">Neither the drawings nor the totals identify the model.</text>
+</svg>

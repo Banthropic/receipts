@@ -1,0 +1,34 @@
+# Local work and temporary files
+.DS_Store
+*.swp
+*~
+*.tmp
+*.bak
+*.log
+tmp/
+temp/
+internal/
+private/
+drafts/
+
+# Local configuration and credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+
+# Attachments and data exports
+*.[pP][dD][fF]
+*.docx
+*.zip
+*.tar
+*.gz
+*.7z
+*.har
+*.pcap
+*.pcapng
+*.jsonl
+*.sqlite*
