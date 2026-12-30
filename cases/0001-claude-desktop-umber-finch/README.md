@@ -10,7 +10,7 @@
 | Test period reported by Anthropic | December 15–27, 2026 · [E16](#e16) |
 | macOS code review by LiteLoaderCC | December 24, 2026 · [E03](#e03) |
 | Initial editorial review | December 28, 2026 |
-| Last reviewed | December 29, 2026 |
+| Last reviewed | December 30, 2026 |
 | Status | **Open. Anthropic says the test is off and deletion is underway. The contents of the encrypted block and any effects on individual accounts remain unverified.** |
 
 ## The short version
@@ -240,6 +240,12 @@ LiteLoaderCC, the team behind the Windows capture, inspected two packages of `20
 
 [Anthropic's release channels](#e16) · [LiteLoaderCC inspection record](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/384a163e14c9ee3724a04c7a1554b7a73936c80f/evidence/umber-finch/20.3155.2/verification.json) · [Sulat's package comparison](https://news.sulat.com/2026/12/28/claude-desktop-device-check/)
 
+### Why does a device check still appear in the web code?
+
+The Windows x64 package for `20.3155.2` no longer contained `umber-finch.bin`. One script in the bundled web pages still referred to the `device_check_token` API endpoint. That script was part of a browser check called Glistening Summit. The reference alone cannot establish that Umber Finch ran again. [E13](#e13) · [E19](#e19)
+
+[Case 0003](../0003-claude-sift-glistening-summit/README.md#windows) examines that script and the separate evidence about Sift.
+
 ### What about phones?
 
 [Anthropic](#e16) says its iOS and Android apps contained code for a similar test. It says it has stopped the checks, is deleting the associated data and plans to remove the code in app updates. The desktop version numbers above do not apply to phones.
@@ -277,6 +283,8 @@ The [code review](#e03) found a way to count key or mouse-button presses over fi
 ### What happened after receipt?
 
 Could Anthropic link results to an account across sessions? When will deletion be complete? What, if anything, must it retain under the legal exception, and for how long?
+
+If Anthropic received any Glistening Summit browser reports, did its [deletion effort](#e16) cover those too?
 
 ### Could a user challenge an error?
 
@@ -360,6 +368,7 @@ Times use UTC +0. Dates without times follow the source. The test dates come fro
 | Dec 29 | Sulat reports that the Linux installer for `20.3155.1` already contained `umber-finch.bin` and describes similarly named settings files. | [E17](#e17) |
 | Dec 29 | We review Anthropic's description of the test, the software updates and the deletion effort. | [E16](#e16) |
 | Dec 29, 05:27 | Osmani apologizes for the lack of transparency and says Anthropic is strengthening its review of changes before release. | [E18](#e18) |
+| Dec 30 | We find the `device_check_token` reference in a Glistening Summit script bundled with Claude Desktop `20.3155.2` for Windows. | [E19](#e19) |
 
 ---
 
@@ -367,7 +376,7 @@ Times use UTC +0. Dates without times follow the source. The test dates come fro
 
 [How we classify sources and assess claims](../../README.md#how-we-read-the-evidence)
 
-First reviewed December 28, 2026. Updated December 29. Times use UTC +0. Revision dates refer to the linked commits. For documents that change, we identify the version or part used where available.
+First reviewed December 28, 2026. Updated December 29 and 30. Times use UTC +0. Revision dates refer to the linked commits. For documents that change, we identify the version or part used where available.
 
 | ID | Source | Source type | What it supports and where it stops |
 |---|---|---|---|
@@ -383,12 +392,13 @@ First reviewed December 28, 2026. Updated December 29. Times use UTC +0. Revisio
 | <a name="e10"></a>E10 | [Claude Code issue #121066](https://github.com/anthropics/claude-code/issues/121066) | Community submission | Dec 28 · Questions raised by a user. No company finding. |
 | <a name="e11"></a>E11 | [LiteLoaderCC, desktop privacy guide](https://github.com/LiteLoaderCC/LiteloaderCC/blob/c07c526dc26f552ebe30d244007f2c03a882c8c9/docs/desktop-privacy-guide.md) | Third-party research | Dec 26 revision · Researchers found no separate user control for the device check in the builds examined. Other builds may differ. |
 | <a name="e12"></a>E12 | [LiteLoaderCC, English summary](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/384a163e14c9ee3724a04c7a1554b7a73936c80f/README.en.md) | Third-party research | Dec 28 revision · Explains the Windows tests and package changes. Same project as E02. |
-| <a name="e13"></a>E13 | [LiteLoaderCC, package verification record](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/384a163e14c9ee3724a04c7a1554b7a73936c80f/evidence/umber-finch/20.3155.2/verification.json) | Third-party research | Dec 28 · `20.3155.2` on macOS arm64 and Windows x64. No Linux result or deletion evidence. |
+| <a name="e13"></a>E13 | [LiteLoaderCC, package verification record](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/384a163e14c9ee3724a04c7a1554b7a73936c80f/evidence/umber-finch/20.3155.2/verification.json) | Third-party research | Dec 28 · `20.3155.2` on macOS arm64 and Windows x64. One web reference to `device_check_token` in each. No Linux result or deletion evidence. |
 | <a name="e14"></a>E14 | [Sysnote, statements and references](https://sysnote.net/news/claude-desktop-s-hidden-umber-finch-device-check-anthropic-s-addy-osmani-says-th) | Secondary reporting | Reproduces and summarizes the posts in E06–E07. Shares its underlying sources with E09. |
 | <a name="e15"></a>E15 | [B1anYu, Claude for Android](https://github.com/B1anYu/claude-telemetry-audit/blob/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/android.md) | Third-party research | Primarily a code review of Claude for Android `1.260930.20`. The researcher also tested the app in an emulator on Oct 6. This study cannot establish desktop behavior or the dates of Anthropic's mobile test. |
 | <a name="e16"></a>E16 | [Anthropic, Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | Official documentation | Reviewed Dec 29 · Dates, scope, [seven desktop data categories](#desktop-data), identifier hashing, file creation, shutdown, release channels, mobile checks and deletion in progress. The FAQ says the check could not control a computer and collected only the information described in the article. No individual reports, account-level records, mobile field list or confirmation of completed deletion. |
 | <a name="e17"></a>E17 | [Sulat, Anthropic explains Claude Desktop's hidden device check](https://news.sulat.com/2026/12/29/anthropic-device-check-explained/) | Third-party research | Dec 29 · Found `umber-finch.bin` in the Linux installer for `20.3155.1`. Checked `20.3155.2` and `19.39161.8` on macOS, Windows and Linux. The suggestion that the FAQ refers to a similarly named settings file remains unconfirmed. |
 | <a name="e18"></a>E18 | [Addy Osmani, public apology](https://x.com/addyosmani/status/2137782466043654191) | Employee statement | Dec 29, 05:27 UTC +0 · Checked via [Impress Watch](https://www.watch.impress.co.jp/docs/news/2168731.html) and a [public copy](https://www.nitter.cf/addyosmani/status/2137782466043654191). Osmani apologized for the lack of transparency, acknowledged that the code was too broad and said Anthropic was strengthening pre-release reviews. We have not independently verified any changes to Anthropic's review process. The post does not describe specific review procedures, identify affected accounts or confirm that deletion was complete. |
+| <a name="e19"></a>E19 | [Banthropic, Case 0003, Windows package comparison](../0003-claude-sift-glistening-summit/checks.md#windows) | Banthropic research | Dec 30 · Windows x64. In `20.3155.1`, we found `device_check_token` in both desktop and bundled web JavaScript. In `20.3155.2`, only the web code contained that name. We found no match in either set of files in `20.10192.1`. These results provide no evidence of a new submission. |
 
 ### Context and attribution
 
@@ -411,7 +421,7 @@ We also checked a public copy of our own post. We could not read the X originals
 
 **Inference.** Equal lengths might suggest a link between the two reports if size varied with the data. The artificial-data control produced the same length. To identify the live fields, we would need evidence of the contents of that submission.
 
-Banthropic reviewed public sources. We did not rerun the component, reproduce the capture, inspect the packages ourselves or verify Anthropic's internal records.
+On December 28 and 29 we reviewed public sources. On December 30 we also [inspected three Windows x64 packages](#e19). We did not run the component, reproduce the capture, inspect other platforms' packages or verify Anthropic's internal records.
 
 ---
 
@@ -451,9 +461,13 @@ We expanded our summary of [E16](#e16) to show the [seven categories](#desktop-d
 
 Anthropic's statement about the limits of collection comes from its FAQ answer about whether the check could control a computer. We still cannot identify the fields in the encrypted block of the [recorded Windows submission](#e02).
 
+### December 30, 2026 — The remaining web reference
+
+We added a [comparison of three Windows builds](#e19) to explain why `device_check_token` still appeared in the web code in `20.3155.2`. Our assessment of the [recorded Windows submission](#e02) is unchanged.
+
 ---
 
-*Last reviewed December 29, 2026.*
+*Last reviewed December 30, 2026.*
 
 *This case remains open for further evidence, company responses, and corrections.*
 

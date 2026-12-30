@@ -14,6 +14,7 @@ When a company fixes a problem, we document that too.
 |---|---|---|---|
 | [0001](cases/0001-claude-desktop-umber-finch/README.md) | Anthropic | [What Did Claude Desktop Send During the Umber Finch Test?](cases/0001-claude-desktop-umber-finch/README.md) | Open. [Anthropic confirms the test has ended](cases/0001-claude-desktop-umber-finch/README.md#e16) and says it is deleting the data. What was in the encrypted block? Did the results affect anyone's account? |
 | [0002](cases/0002-openai-codex-model-routing/README.md) | OpenAI | [You Selected GPT-6.3 Astra. Which Model Answered?](cases/0002-openai-codex-model-routing/README.md) | Open. Users report a gap between model labels and test results. We could not verify the serving model or usage deduction for any disputed request. |
+| [0003](cases/0003-claude-sift-glistening-summit/README.md) | Anthropic | [What Did Claude’s Other Device Checks Send?](cases/0003-claude-sift-glistening-summit/README.md) | Open. On a Mac, researchers saw Sift’s script send an account ID to an Anthropic address. Did Anthropic also receive browser reports from Glistening Summit? |
 
 ## What We Cover
 
@@ -39,6 +40,7 @@ We ask two questions about each claim. **Who is the source? What does the eviden
 | Company statement | What the company or an authorized representative said in response to a question. |
 | Employee statement | What an identifiable employee said, attributed to that person. |
 | Public source code | How a specific version of the software defines a field or implements a feature. |
+| Banthropic research | What we examined or measured ourselves, with the method, results and limits of each check. |
 | Third-party research | What outside researchers observed in code, software packages, network traffic, or experiments. |
 | Third-party methodology | How a tool or test works and where it can go wrong. |
 | User report | What someone says they experienced firsthand. |
