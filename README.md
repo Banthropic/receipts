@@ -15,6 +15,7 @@ When a company fixes a problem, we document that too.
 | [0001](cases/0001-claude-desktop-umber-finch/README.md) | Anthropic | [What Did Claude Desktop Send During the Umber Finch Test?](cases/0001-claude-desktop-umber-finch/README.md) | Open. [Anthropic confirms the test has ended](cases/0001-claude-desktop-umber-finch/README.md#e16) and says it is deleting the data. What was in the encrypted block? Did the results affect anyone's account? |
 | [0002](cases/0002-openai-codex-model-routing/README.md) | OpenAI | [You Selected GPT-6.3 Astra. Which Model Answered?](cases/0002-openai-codex-model-routing/README.md) | Open. Users report a gap between model labels and test results. We could not verify the serving model or usage deduction for any disputed request. |
 | [0003](cases/0003-claude-sift-glistening-summit/README.md) | Anthropic | [What Did Claude’s Other Device Checks Send?](cases/0003-claude-sift-glistening-summit/README.md) | Open. On a Mac, researchers saw Sift’s script send an account ID to an Anthropic address. Did Anthropic also receive browser reports from Glistening Summit? |
+| [0004](cases/0004-claude-research-restrictions/README.md) | Anthropic | [You Paid for Claude. What If It Blocks Your Research?](cases/0004-claude-research-restrictions/README.md) | Open. Opus 5.6 can block pretraining research. Some [API refusals](cases/0004-claude-research-restrictions/README.md#e16) are billable even with zero output. Can another model finish the work? When can customers get a refund? |
 
 ## What We Cover
 
