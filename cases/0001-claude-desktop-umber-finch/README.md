@@ -10,12 +10,12 @@
 | Test period reported by Anthropic | December 15–27, 2026 · [E16](#e16) |
 | macOS code review by LiteLoaderCC | December 24, 2026 · [E03](#e03) |
 | Initial editorial review | December 28, 2026 |
-| Last reviewed | December 30, 2026 |
+| Last reviewed | January 1, 2027 |
 | Status | **Open. Anthropic says the test is off and deletion is underway. The contents of the encrypted block and any effects on individual accounts remain unverified.** |
 
 ## The short version
 
-[Anthropic](#e16) says its fraud prevention test reached fewer than 10% of the Free, Pro, Max and Ultra accounts that used Claude Desktop from December 15 to 27. The company has described the kinds of data it collected and says deletion is underway, except where the law requires retention.
+[Anthropic](#e16) says its fraud prevention test reached fewer than 10% of the Free, Pro, Max and Ultra accounts that used Claude Desktop from December 15 to 27, 2026. The company has described the kinds of data it collected and says deletion is underway, except where the law requires retention.
 
 What left one Windows computer during the test? Two often-cited numbers come from different parts of the investigation into **Umber Finch**.
 
@@ -23,7 +23,7 @@ What left one Windows computer during the test? Two often-cited numbers come fro
 
 **136 fields** appeared in memory when the researchers ran the component in an isolated test process. The output matched the size of the live block. So did the output from a test with artificial data.
 
-We still don't know what was in the encrypted block, whether a report affected anyone's access or when deletion will be complete.
+On January 1, 2027, [Anthropic’s engineering lead apologized](#privacy-response) and said the company was auditing its vendors and its own data collection. We still don't know what was in the encrypted block, whether a report affected anyone's access or when deletion will be complete.
 
 [Anthropic's explanation](#e16) · [Live capture and offline experiment](#e02) · [Osmani's account](#e06) · [Package checks](#e08)
 
@@ -205,6 +205,18 @@ Osmani reiterated that the tests were off for everyone. His post did not say wha
 
 We could not read the original post directly on X. We checked the English text reproduced by [Impress Watch](https://www.watch.impress.co.jp/docs/news/2168731.html) against a [public copy of the post](https://www.nitter.cf/addyosmani/status/2137782466043654191).
 
+<a name="privacy-response"></a>
+
+### Anthropic’s January 1 response
+
+**January 1, 2027, 02:24 UTC +0.** In a [post from Anthropic](#e20), engineering lead Rahul Patil apologized for mistakes in two privacy incidents and for taking too long to tell users. He said Anthropic was auditing its relationships with all vendors and would report any findings from that audit.
+
+Anthropic was also auditing its own practices and ending unnecessary data collection, Patil said. He pledged to explain what data the company needs and how it collects it. He also said Anthropic would publish privacy principles and was investing more in staff and infrastructure.
+
+[Anthropic’s follow-up](#e21) linked two Help Center articles. The statement that the check did not read chats, documents or typed text applies to the [December test](#e16). The [other article](#e22) describes sending titles and other data to Sift in error. A chat title can contain a user’s exact words. [Case 0003](../0003-claude-sift-glistening-summit/README.md#sift-disclosure) covers who may have been affected.
+
+The posts give no audit results. They do not confirm that deletion is complete or promise to review past account suspensions. Neither article identifies the contents of the [Windows report’s encrypted block](#e02).
+
 ---
 
 ## 6. Has the component been removed?
@@ -249,6 +261,8 @@ The Windows x64 package for `20.3155.2` no longer contained `umber-finch.bin`. O
 ### What about phones?
 
 [Anthropic](#e16) says its iOS and Android apps contained code for a similar test. It says it has stopped the checks, is deleting the associated data and plans to remove the code in app updates. The desktop version numbers above do not apply to phones.
+
+For the separate Sift incident, see [Anthropic’s mobile version advice in Case 0003](../0003-claude-sift-glistening-summit/README.md#ask). That advice does not identify the build that removes the mobile test code.
 
 ---
 
@@ -342,13 +356,13 @@ Anthropic has described the test and acknowledged that the code could access mor
 
 The public record now answers parts of all three questions. A useful next step would be a field-by-field explanation of a report, including whether it contained input counts. Users also need a way to find out whether a check affected their access and how to challenge a mistake.
 
-We will track any evidence of completed deletion, legally required retention and the use of these reports in account decisions.
+We will track any findings Anthropic reports from its [audit of vendor relationships](#e20). We will also check whether deletion is complete, what data Anthropic must keep by law and whether it used Umber Finch reports to make decisions about individual accounts.
 
 ---
 
 ## 11. Timeline
 
-Times use UTC +0. Dates without times follow the source. The test dates come from Anthropic. December 29 is when we checked its Help Center article.
+Times use UTC +0. Dates without times follow the source. The test dates come from Anthropic. We checked its [Help Center article](#e16) on December 29, 2026, and again on January 1, 2027.
 
 | Date | Development | Source |
 |---|---|---|
@@ -369,6 +383,8 @@ Times use UTC +0. Dates without times follow the source. The test dates come fro
 | Dec 29 | We review Anthropic's description of the test, the software updates and the deletion effort. | [E16](#e16) |
 | Dec 29, 05:27 | Osmani apologizes for the lack of transparency and says Anthropic is strengthening its review of changes before release. | [E18](#e18) |
 | Dec 30 | We find the `device_check_token` reference in a Glistening Summit script bundled with Claude Desktop `20.3155.2` for Windows. | [E19](#e19) |
+| Jan 1, 2027, 02:24 | Patil apologizes and describes the audits. Anthropic links the December test and the Sift disclosure as two separate incidents. | [E20](#e20) · [E21](#e21) |
+| Jan 1, 2027 | We revisit the test FAQ and review the Sift notice. Neither article gives a date for completed deletion. | [E16](#e16) · [E22](#e22) |
 
 ---
 
@@ -376,7 +392,7 @@ Times use UTC +0. Dates without times follow the source. The test dates come fro
 
 [How we classify sources and assess claims](../../README.md#how-we-read-the-evidence)
 
-First reviewed December 28, 2026. Updated December 29 and 30. Times use UTC +0. Revision dates refer to the linked commits. For documents that change, we identify the version or part used where available.
+First reviewed December 28, 2026. Updated December 29 and 30, 2026, and January 1, 2027. Times use UTC +0. Revision dates refer to the linked commits. For documents that change, we identify the version or part used where available.
 
 | ID | Source | Source type | What it supports and where it stops |
 |---|---|---|---|
@@ -395,10 +411,13 @@ First reviewed December 28, 2026. Updated December 29 and 30. Times use UTC +0. 
 | <a name="e13"></a>E13 | [LiteLoaderCC, package verification record](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/384a163e14c9ee3724a04c7a1554b7a73936c80f/evidence/umber-finch/20.3155.2/verification.json) | Third-party research | Dec 28 · `20.3155.2` on macOS arm64 and Windows x64. One web reference to `device_check_token` in each. No Linux result or deletion evidence. |
 | <a name="e14"></a>E14 | [Sysnote, statements and references](https://sysnote.net/news/claude-desktop-s-hidden-umber-finch-device-check-anthropic-s-addy-osmani-says-th) | Secondary reporting | Reproduces and summarizes the posts in E06–E07. Shares its underlying sources with E09. |
 | <a name="e15"></a>E15 | [B1anYu, Claude for Android](https://github.com/B1anYu/claude-telemetry-audit/blob/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/android.md) | Third-party research | Primarily a code review of Claude for Android `1.260930.20`. The researcher also tested the app in an emulator on Oct 6. This study cannot establish desktop behavior or the dates of Anthropic's mobile test. |
-| <a name="e16"></a>E16 | [Anthropic, Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | Official documentation | Reviewed Dec 29 · Dates, scope, [seven desktop data categories](#desktop-data), identifier hashing, file creation, shutdown, release channels, mobile checks and deletion in progress. The FAQ says the check could not control a computer and collected only the information described in the article. No individual reports, account-level records, mobile field list or confirmation of completed deletion. |
+| <a name="e16"></a>E16 | [Anthropic, Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | Official documentation | Reviewed Dec 29, 2026 and Jan 1, 2027 · Dates, scope, [seven desktop data categories](#desktop-data), identifier hashing, file creation, shutdown, release channels, mobile checks and deletion in progress. The FAQ says the check could not control a computer and collected only the information described in the article. No individual reports, account-level records, mobile field list or confirmation of completed deletion. |
 | <a name="e17"></a>E17 | [Sulat, Anthropic explains Claude Desktop's hidden device check](https://news.sulat.com/2026/12/29/anthropic-device-check-explained/) | Third-party research | Dec 29 · Found `umber-finch.bin` in the Linux installer for `20.3155.1`. Checked `20.3155.2` and `19.39161.8` on macOS, Windows and Linux. The suggestion that the FAQ refers to a similarly named settings file remains unconfirmed. |
 | <a name="e18"></a>E18 | [Addy Osmani, public apology](https://x.com/addyosmani/status/2137782466043654191) | Employee statement | Dec 29, 05:27 UTC +0 · Checked via [Impress Watch](https://www.watch.impress.co.jp/docs/news/2168731.html) and a [public copy](https://www.nitter.cf/addyosmani/status/2137782466043654191). Osmani apologized for the lack of transparency, acknowledged that the code was too broad and said Anthropic was strengthening pre-release reviews. We have not independently verified any changes to Anthropic's review process. The post does not describe specific review procedures, identify affected accounts or confirm that deletion was complete. |
 | <a name="e19"></a>E19 | [Banthropic, Case 0003, Windows package comparison](../0003-claude-sift-glistening-summit/checks.md#windows) | Banthropic research | Dec 30 · Windows x64. In `20.3155.1`, we found `device_check_token` in both desktop and bundled web JavaScript. In `20.3155.2`, only the web code contained that name. We found no match in either set of files in `20.10192.1`. These results provide no evidence of a new submission. |
+| <a name="e20"></a>E20 | [Anthropic, Rahul Patil’s apology over two privacy incidents](https://x.com/AnthropicAI/status/2138823724597948788) | Company statement | Jan 1, 2027, 02:24 UTC +0 · Checked the original X post. Anthropic’s engineering lead apologized for mistakes and slow communication and announced audits of vendors and internal data collection. No audit results or commitment to revisit suspensions. |
+| <a name="e21"></a>E21 | [Anthropic, follow-up on the two incidents](https://x.com/AnthropicAI/status/2138823726552809906) | Company statement | Jan 1, 2027, 02:24 UTC +0 · Checked the original X post. Links to separate accounts of the [fraud prevention test](#e16) and the [Sift incident](#e22). It does not say whether the data traveled by the same route. |
+| <a name="e22"></a>E22 | [Anthropic, titles, page addresses and some mobile location data shared with Sift in error](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) | Official documentation | Reviewed the Help Center article Jan 1, 2027 · Describes a separate incident. It cannot identify the fields in an Umber Finch report. |
 
 ### Context and attribution
 
@@ -413,7 +432,9 @@ We checked Osmani's posts from December 27 and 28 ([E06](#e06) and [E07](#e07)) 
 
 For [E18](#e18), we compared the full English text reproduced by [Impress Watch](https://www.watch.impress.co.jp/docs/news/2168731.html) with a [public copy of the post](https://www.nitter.cf/addyosmani/status/2137782466043654191). Both reproduce the same statement.
 
-We also checked a public copy of our own post. We could not read the X originals directly for this review. Times for X posts come from their post IDs.
+We also checked a public copy of our own post. For those December posts we could not read the X originals directly, so we derived their times from the post IDs.
+
+On January 1, 2027, we read the original [statement](#e20) and [follow-up](#e21) on X and checked their timestamps and the two linked articles. All four sources come from Anthropic. We could not independently verify the progress of deletion.
 
 **Official confirmation.** [Anthropic](#e16) confirms it ran and ended the desktop test and identifies [seven categories of data](#desktop-data) it collected. The company says it is deleting the data, except where the law requires retention.
 
@@ -465,9 +486,13 @@ Anthropic's statement about the limits of collection comes from its FAQ answer a
 
 We added a [comparison of three Windows builds](#e19) to explain why `device_check_token` still appeared in the web code in `20.3155.2`. Our assessment of the [recorded Windows submission](#e02) is unchanged.
 
+### January 1, 2027 — Anthropic’s apology and audits
+
+We added [Patil’s statement](#e20) and [Anthropic’s follow-up](#e21). We separated the [Sift disclosure](#e22) from the findings on the desktop test. The [release guidance](#e16) and our assessment of the Windows capture are unchanged.
+
 ---
 
-*Last reviewed December 30, 2026.*
+*Last reviewed January 1, 2027.*
 
 *This case remains open for further evidence, company responses, and corrections.*
 
